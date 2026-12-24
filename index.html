@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>A Christmas Surprise</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>A surprise for you🎄</h1>
+        <p class="hint">Tap the gift</p>
+
+        <div class="gift" id="gift">
+            <div class="lid"></div>
+            <div class="box"></div>
+        </div>
+
+        <div class="card" id="card">
+            <form class="card-lock" id="lockForm">
+                <h2>Locked Gift</h2>
+                <p class="lock-sub">Enter the passcode, hehe</p>
+                <input
+                    type="password"
+                    id="passcodeInput"
+                    inputmode="numeric"
+                    pattern="\d{6}"
+                    maxlength="6"
+                    autocomplete="one-time-code"
+                    placeholder="••••••"
+                    required
+                />
+                <button type="submit">Unlock</button>
+                <p class="lock-error" id="lockError" role="alert"></p>
+            </form>
+
+            <div class="card-message" id="card-message" hidden>
+                <h2>Merry Christmas, my buddy</h2>
+                <p>Thank you for every moment that we spent together and making me smile.
+                    I promise I'll by your side, no matter what, always and forever. I love you so muchhhhh Ma"</p>
+                <p class="from">From your Ka Lay Lay</p>
+            </div>
+        </div>
+        
+
+    <img class="bg-sticker s1" src="stickers/sticker1.png" alt="" />
+    <img class="bg-sticker s2" src="stickers/sticker2.png" alt="" />
+    <img class="bg-sticker s3" src="stickers/sticker3.png" alt="" />
+    <img class="bg-sticker s4" src="stickers/sticker4.png" alt="" />
+
+        <script src="script.js"></script>
+    </body>
+</html>
